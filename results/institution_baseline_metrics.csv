@@ -1,0 +1,6 @@
+policy,lab,annual_arrivals_events,annual_processed_events,annual_utilization_pct,mean_end_queue_events,max_end_queue_events,days_arrivals_over_capacity
+proposed,A,2486.0,2486.0,11.134999552091731,0.7568306010928961,103.0,3
+proposed,B,18380.0,18188.0,81.46555585416107,107.40983606557377,605.0,96
+qaad,A,3565.0,3565.0,15.967929767983517,0.12295081967213115,21.0,4
+qaad,B,17398.0,17351.0,77.71656364776494,44.30054644808743,282.0,86
+
